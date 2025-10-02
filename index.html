@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luxury Lash Extensions for Effortless Beauty | Devine Lash</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header id="header-section">
+      <div class="overlay"></div>
+      <nav class="navbar">
+        <div class="logo">Devine Lashes</div>
+        <span class="menu-icon material-symbols-outlined"> menu </span>
+        <ul class="nav-links">
+          <li><a href="#index.html">Home</a></li>
+          <li><a href="#services-section">Services</a></li>
+          <li><a href="#gallery-section">Gallery</a></li>
+          <li>
+            <a href="#appointment-section" class="btn-link">Book Appointment</a>
+          </li>
+        </ul>
+      </nav>
+      <div class="hero-section-container">
+        <div class="hero-details">
+          <h1>Eyes That Speak Without Words.</h1>
+          <p>Lashes that have a lasting impression</p>
+          <div class="hero-btn">
+            <a href="#appointment-section"
+              ><button class="appointment-btn">BOOK APPOINTMENT</button></a
+            >
+            <a href="#gallery-section"
+              ><button class="gallery-btn">VIEW GALLERY</button></a
+            >
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- SERVICES SECTION -->
+    <section id="services-section">
+      <h2 class="section-title">The Devine Touch</h2>
+
+      <div class="services-container">
+        <!-- Classic Lash -->
+        <div class="service-card">
+          <img src="./assets/Classic Lash Set.jpg" alt="Classic Lash Set" />
+          <div class="service-info">
+            <h3>Classic Lash Set</h3>
+            <p>
+              A soft, elegant, and natural look. Each lash is applied
+              individually for a subtle enhancement that brightens your eyes.
+            </p>
+            <p class="price">Price: Ksh 3,500</p>
+            <a href="#appointment-section"
+              ><button class="service-btn">Book Now</button></a
+            >
+          </div>
+        </div>
+
+        <!-- Hybrid Lash -->
+        <div class="service-card">
+          <img src="./assets/Hybrid.jpg" alt="Hybrid Lash Set" />
+          <div class="service-info">
+            <h3>Hybrid Lash Set</h3>
+            <p>
+              The perfect blend of Classic and Volume lashes — giving you a
+              fuller, fluffier look while keeping it natural.
+            </p>
+            <p class="price">Price: Ksh 4,500</p>
+            <a href="#appointment-section"
+              ><button class="service-btn">Book Now</button></a
+            >
+          </div>
+        </div>
+
+        <!-- Volume Lash -->
+        <div class="service-card">
+          <img src="./assets/volume.jpg" alt="Volume Lashes" />
+          <div class="service-info">
+            <h3>Volume Lashes</h3>
+            <p>
+              Bold, fluffy, and glamorous. Multiple lightweight lash fans are
+              applied to give you that striking, fuller look.
+            </p>
+            <p class="price">Price: Ksh 5,500</p>
+            <a href="#appointment-section"
+              ><button class="service-btn">Book Now</button></a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section id="gallery-section" class="gallery">
+      <h2>Our Gallery</h2>
+      <div class="gallery-grid">
+        <img
+          src="./assets/istockphoto-1364149703-612x612.jpg"
+          alt="Lash Extension 1"
+        />
+        <img
+          src="./assets/istockphoto-1314502437-612x612.jpg"
+          alt="Lash Extension 2"
+        />
+
+        <img src="./assets/volume.jpg" alt="Lash Extension 4" />
+        <img src="./assets/ii.jpg" alt="Lash Extension 5" />
+        <img
+          src="./assets/istockphoto-487101255-612x612.jpg"
+          alt="Lash Extension 6"
+        />
+
+        <img
+          src="./assets/istockphoto-2224990968-612x612.jpg"
+          alt="Lash Extension 6"
+        />
+      </div>
+    </section>
+
+    <!-- APPOINTMENT SECTION -->
+    <section id="appointment-section" class="appointment">
+      <h2>Book Your Appointment</h2>
+      <form class="appointment-form" id="appointment-form">
+        <input type="text" name="user_name" placeholder="Your Name" required />
+        <input
+          type="email"
+          name="user_email"
+          placeholder="Your Email"
+          required
+        />
+        <input
+          type="tel"
+          name="user_phone"
+          placeholder="Phone Number"
+          required
+        />
+        <select name="service" required>
+          <option value="">Select Service</option>
+          <option value="classic">Classic Lash Set</option>
+          <option value="hybrid">Hybrid Lash Set</option>
+          <option value="volume">Volume Lash Set</option>
+        </select>
+        <input type="date" required />
+        <input type="time" required />
+        <button type="submit">Confirm Appointment</button>
+      </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="footer-section">
+      <p class="tagline">Enhancing natural beauty, one lash at a time.</p>
+
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#index.html">Home</a></li>
+            <li><a href="#services-section">Services</a></li>
+            <li><a href="#gallery-section">Gallery</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Info</h4>
+          <p>Location: Nairobi, Kenya</p>
+          <p>Phone: 0707 608 622</p>
+          <p>Email: info@devinelashes.com</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Socials</h4>
+          <ul>
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Whatsapp</a></li>
+            <li><a href="#">Tiktok</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@2/dist/email.min.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
