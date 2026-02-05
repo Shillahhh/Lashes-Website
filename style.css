@@ -375,6 +375,7 @@ button {
 
 .service-info p {
   font-size: 0.85rem;
+  line-height: 1.5rem;
   margin-bottom: 10px;
   color: var(--text-color);
 }
@@ -602,13 +603,9 @@ section {
 
 .footer-col ul {
   list-style: none;
-  padding: 0;
-  margin: 0;
 }
 
-.footer-col ul li {
-  margin: 0.5rem 0;
-}
+
 
 .footer-col ul li a {
   color: var(--text-color);
