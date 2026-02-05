@@ -274,6 +274,8 @@ button {
 @media (min-width: 1024px) {
   .logo {
     white-space: nowrap;
+    font-size: 1.4rem;
+    font-weight: 900;
   }
 
   .navbar {
@@ -282,18 +284,18 @@ button {
 
   .nav-links {
     justify-content: flex-end;
-    padding-right: 40px;
   }
 
   .nav-links li a {
     text-decoration: none;
     color: rgba(255, 255, 255, 0.748);
     font-weight: 400;
+    font-size: 0.9rem;
   }
 
   /* Font sizes for desktop */
   h1 {
-    font-size: 1.8rem;
+    font-size: 2rem;
   }
   h2 {
     font-size: 1.6rem;
@@ -311,16 +313,16 @@ button {
   .hero-section-container p {
     color: rgba(255, 255, 255, 0.748);
     font-weight: 300;
-    font-size: 0.9rem;
-  }
-
-  .hero-btn button {
-    padding: 1rem 2rem;
     font-size: 1.1rem;
+  }
+  .hero-btn .appointment-btn {
+    padding: 1rem 2rem;
+    font-size: 1.2rem;
   }
 
   .hero-btn .gallery-btn {
     background-color: var(--accent-color);
+    font-size: 0.9rem;
   }
 }
 
@@ -378,7 +380,7 @@ button {
 }
 
 .service-info p {
-  font-size: 0.85rem;
+  font-size: 1.2rem;
   line-height: 1.5rem;
   margin-bottom: 10px;
   color: var(--text-color);
@@ -428,13 +430,9 @@ button {
   }
 
   .service-info h3 {
-    font-size: 1.1rem;
+    font-size: 1.4rem;
   }
 
-  .service-info p {
-    font-size: 0.8rem;
-    line-height: 1rem;
-  }
 }
 
 section {
@@ -666,16 +664,16 @@ section {
   }
 
   .footer-col h4 {
-    font-size: 0.9rem;
+    font-size: 1rem;
     color: var(--accent-color);
   }
 
   .footer-col ul li a {
-    font-size: 0.8rem;
+    font-size: 1.1rem;
   }
 
   .footer-col p {
     color: var(--text-color);
-    font-size: 0.8rem;
+    font-size: 1.1rem;
   }
 }
